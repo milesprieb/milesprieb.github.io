@@ -5,7 +5,7 @@ nav: false
 nav_order: 6
 dropdown: true
 children: 
-    - title: publications
+    - title: publications/patents
       permalink: /publications/
     - title: divider
     - title: projects
